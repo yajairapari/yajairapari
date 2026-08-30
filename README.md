@@ -79,15 +79,22 @@ My first Java project, developed using **Apache NetBeans** while learning progra
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=yajairapari)](https://git.io/streak-stats)
 ---
 
-## 🎯 What I'm Working Towards
-
-```text
-📡 Telecommunications
-        ↓
-💻 Programming
-        ↓
-🤖 Artificial Intelligence
-        ↓
-🔬 Scientific Research
-        ↓
-🚀 Space Technology
+<table border="0">
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://media.tenor.com/fMXiYeDrEtQAAAAj/transparent-fluttershy.gif" width="100%" alt="Fluttershy GIF" />
+    </td>
+    <td width="65%" valign="top">
+<h2>🎯 What I'm Working Towards</h2>
+<p>📡 Telecommunications</p>
+<p>⬇️</p>
+<p>💻 Programming</p>
+<p>⬇️</p>
+<p>🤖 Artificial Intelligence</p>
+<p>⬇️</p>
+<p>🔬 Scientific Research</p>
+<p>⬇️</p>
+<p>🚀 Space Technology</p>
+    </td>
+  </tr>
+</table>
