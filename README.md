@@ -18,6 +18,10 @@
 
 ---
 
+<table border="0">
+  <tr>
+    <td width="65%" valign="top">
+
 ## 🌸 About Me
 
 I'm a **Telecommunications Engineering student at Universidad Nacional Mayor de San Marcos (UNMSM)** from Peru 🇵🇪.
@@ -25,6 +29,13 @@ I'm a **Telecommunications Engineering student at Universidad Nacional Mayor de 
 I'm currently building my foundations in **Java, Python and C++**, while exploring **Artificial Intelligence, Data Science, scientific research and space technology**.
 
 I enjoy learning through projects, solving problems and turning ideas into something practical. I'm at the beginning of my programming journey, and I'm using GitHub to document my progress and the projects I build along the way. 💻✨
+
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://i.pinimg.com/originals/d5/23/7a/d5237ab73a839711803cf7f93c3bdd29.gif" width="100%" alt="Eevee Goth GIF" />
+    </td>
+  </tr>
+</table>
 
 ---
 
