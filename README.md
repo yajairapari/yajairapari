@@ -67,10 +67,9 @@ My first Java project, developed using **Apache NetBeans** while learning progra
 
 <div align="center">
 
-[![Yajaira's GitHub stats](https://github-readme-stats.vercel.app/api?username=yajairapari&show_icons=true&theme=tokyonight)](https://github.com/yajairapari)
+<img src="https://github-readme-stats.vercel.app/api?username=yajairapari&show_icons=true&theme=tokyonight&count_private=true" alt="Yajaira's GitHub Stats" />
 
 </div>
-
 ---
 
 ## 🎯 What I'm Working Towards
