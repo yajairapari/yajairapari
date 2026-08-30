@@ -43,6 +43,9 @@ I enjoy learning through projects, solving problems and turning ideas into somet
 - 🚀 Space & Aerospace Technology
 
 ---
+<p align="center">
+  <img src="https://64.media.tumblr.com/50f8865b1cdc0321343e1220e0b6c86a/ab7f9caff4994bd6-49/s1280x1920/bddb0ffaff953604a88c3a951049fc489e560fe3.gif" width="100%" alt="Palmon Digimon Separator" />
+</p>
 
 ## 🚀 Featured Projects
 
