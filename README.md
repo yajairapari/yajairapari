@@ -2,7 +2,7 @@
 
 <img src="https://i.pinimg.com/736x/2f/7e/8b/2f7e8b6c60d194ed76fcf9d856bf965d.jpg" width="100%" alt="Header Banner" />
 
-# 👋 Hi, I'm Yajaira!
+# 👋 Hi, I'm Yhajaira!
 
 ### 🚀 Telecommunications Engineering Student
 
