@@ -65,11 +65,7 @@ My first Java project, developed using **Apache NetBeans** while learning progra
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=yajairapari&show_icons=true&theme=tokyonight&count_private=true" alt="Yajaira's GitHub Stats" />
-
-</div>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=yajairapari)](https://git.io/streak-stats)
 ---
 
 ## 🎯 What I'm Working Towards
