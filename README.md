@@ -1,16 +1,87 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**yajairapari/yajairapari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Yajaira!
 
-Here are some ideas to get you started:
+### 🚀 Telecommunications Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Programming • Artificial Intelligence • Scientific Research • Space Technology**
+
+🇵🇪 Peru | 🎓 UNMSM
+
+<br>
+
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,50:9b59b6,100:1e3a8a&height=120&section=header](https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,50:9b59b6,100:1e3a8a&height=120&section=header)"/>
+
+</div>
+
+---
+
+## 🌸 About Me
+
+I'm a **Telecommunications Engineering student at Universidad Nacional Mayor de San Marcos (UNMSM)** from Peru 🇵🇪.
+
+I'm currently building my foundations in **Java, Python and C++**, while exploring **Artificial Intelligence, Data Science, scientific research and space technology**.
+
+I enjoy learning through projects, solving problems and turning ideas into something practical. I'm at the beginning of my programming journey, and I'm using GitHub to document my progress and the projects I build along the way. 💻✨
+
+---
+
+## 🧠 Currently Learning
+
+<p align="center">
+  <img src="[https://skillicons.dev/icons?i=java,py,cpp,git,github,vscode,arduino](https://skillicons.dev/icons?i=java,py,cpp,git,github,vscode,arduino)" />
+</p>
+
+- ☕ Java — programming fundamentals & object-oriented programming
+- 🐍 Python — programming, data science & AI
+- ⚙️ C++ — programming fundamentals
+- 🤖 Artificial Intelligence & Data Science
+- 📡 Telecommunications
+- 🔬 Scientific Research
+- 🚀 Space & Aerospace Technology
+
+---
+
+## 🚀 Featured Projects
+
+### 🌸 Pink Calculator — Java
+
+My first Java project, developed using **Apache NetBeans** while learning programming fundamentals and GUI development.
+
+**What I practiced:**
+
+- Variables and data types
+- User input
+- Arithmetic operations
+- Conditional logic
+- Java GUI development
+- Working with NetBeans
+
+🔗 **[View Project](https://github.com/yajairapari)**
+
+> 🌱 The first project of my programming journey.
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+[![Yajaira's GitHub stats](https://github-readme-stats.vercel.app/api?username=yajairapari&show_icons=true&theme=tokyonight)](https://github.com/yajairapari)
+
+</div>
+
+---
+
+## 🎯 What I'm Working Towards
+
+```text
+📡 Telecommunications
+        ↓
+💻 Programming
+        ↓
+🤖 Artificial Intelligence
+        ↓
+🔬 Scientific Research
+        ↓
+🚀 Space Technology
